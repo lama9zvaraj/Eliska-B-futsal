@@ -1,0 +1,318 @@
+<style>
+.eb{display:grid;gap:28px;font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.eb *{box-sizing:border-box;min-width:0}
+.eb-h1{font:400 clamp(30px,5vw,44px)/1.1 var(--font-anthropic-serif);margin:0 0 8px}
+.eb-h2{font-size:20px;font-weight:600;margin:0 0 4px;line-height:1.25}
+.eb-p{margin:0;max-width:72ch;line-height:1.5}
+.eb-m{color:var(--color-fg-muted);font-size:14px;line-height:1.45;margin:0 0 14px;max-width:75ch}
+.eb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.eb-f{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.eb-f label{display:grid;gap:4px;font-size:13px;color:var(--color-fg-muted);flex:1 1 150px;max-width:240px}
+.eb-f select,.eb-f input{width:100%;min-height:42px;font-size:16px;color:var(--color-fg)}
+.eb-f input{padding:0 12px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);font-family:inherit}
+.eb-b{min-height:42px;padding:0 14px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg);font:inherit;font-size:15px;cursor:pointer}
+.eb-b:focus-visible,.eb-f :focus-visible,.eb a:focus-visible{outline:2px solid var(--color-fg);outline-offset:2px}
+.eb-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:20px 12px}
+.eb-k div{display:grid;gap:2px}
+.eb-k span{font-size:14px;color:var(--color-fg-muted)}
+.eb-k b{font:400 34px/1.1 var(--font-anthropic-serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.eb-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:28px}
+.eb-c{position:relative;min-height:240px}
+.eb-c svg{display:block;width:100%}
+.eb-c text{font-family:var(--font-anthropic-sans);font-size:12px;fill:var(--cds-text-secondary)}
+.eb-c .h{paint-order:stroke;stroke:var(--color-panel);stroke-width:5px;stroke-linejoin:round}
+.eb-c .n{fill:var(--color-fg);font-size:13px}
+.eb-t{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.4;white-space:pre-line;max-width:220px;opacity:0;z-index:2}
+.eb-l{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--color-fg-muted);margin-bottom:8px}
+.eb-l i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px}
+.eb-s{overflow:auto;max-height:560px}
+.eb-tb{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.eb-tb th{position:sticky;top:0;background:var(--color-panel);text-align:left;font-weight:500;color:var(--color-fg-muted);font-size:13px;padding:6px 8px;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.eb-tb td{padding:8px;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.eb-tb .r{text-align:right}
+.eb-tb .us td{font-weight:650;background:color-mix(in srgb,var(--color-fg) 8%,transparent)}
+.eb-tb a{color:inherit;display:inline-block;padding:4px 0}
+.eb-e{color:var(--color-fg-muted);padding:16px 8px}
+</style>
+<div class="eb">
+<header>
+<h1 class="eb-h1" id="titul">Eliška Brno B: historie týmu</h1>
+<p class="eb-p">Brněnský futsal, 2. třída. Historie týmu od první sezóny: <b data-draw="rozsah" data-source="sezony">—</b>. Nejlepší střelec zobrazených sezón: <b data-draw="top" data-source="top" data-field="hrac" data-row="0">—</b>, počet gólů <b data-draw="topg" data-source="top" data-field="goly" data-row="0">—</b>.</p>
+</header>
+
+<section class="eb-f" id="filtry" aria-label="Filtry zápasů">
+<label>Sezóna<select class="dash-select" id="f-sezona" data-draw="f-sezona" data-source="zapasy"></select></label>
+<label>Soupeř<select class="dash-select" id="f-souper" data-draw="f-souper" data-source="zapasy"></select></label>
+<label>Výsledek<select class="dash-select eb-p1" id="f-vysledek" data-p="vysledek"><option value="">Všechny</option><option value="výhra">Výhry</option><option value="remíza">Remízy</option><option value="prohra">Prohry</option></select></label>
+<label>Role<select class="dash-select eb-p1" id="f-role" data-p="role"><option value="">Domácí i hosté</option><option value="domácí">Domácí</option><option value="hosté">Hosté</option></select></label>
+<label>Skóroval hráč<select class="dash-select" id="f-strelec" data-draw="f-strelec" data-source="goly"></select></label>
+<button type="button" class="eb-b eb-reset" id="f-reset">Zrušit filtry</button>
+</section>
+
+<section class="eb-card" id="souhrn-karta" data-embeddable>
+<div class="eb-k">
+<div><span>Zápasy</span><b data-draw="k" data-source="souhrn" data-field="zapasy" data-row="0">—</b></div>
+<div><span>Výhry</span><b data-draw="k" data-source="souhrn" data-field="vyhry" data-row="0">—</b></div>
+<div><span>Remízy</span><b data-draw="k" data-source="souhrn" data-field="remizy" data-row="0">—</b></div>
+<div><span>Prohry</span><b data-draw="k" data-source="souhrn" data-field="prohry" data-row="0">—</b></div>
+<div><span>Vstřelené góly</span><b data-draw="k" data-source="souhrn" data-field="vstrelene" data-row="0">—</b></div>
+<div><span>Obdržené góly</span><b data-draw="k" data-source="souhrn" data-field="obdrzene" data-row="0">—</b></div>
+<div><span>Vstřelené na zápas</span><b data-draw="k" data-source="souhrn" data-field="vstrelene_na_zapas" data-row="0">—</b></div>
+<div><span>Obdržené na zápas</span><b data-draw="k" data-source="souhrn" data-field="obdrzene_na_zapas" data-row="0">—</b></div>
+</div>
+<p class="eb-m" style="margin:16px 0 0">Počítáno ze zápasů se známým výsledkem. U zápasů v počtu <b data-draw="k" data-source="chybi" data-field="zapasy" data-row="0">—</b> zdroj výsledek neuvádí (2022/23 dvakrát Slavoj a Žab. Vlci C, 2024/25 Attack a Red Devils), jsou proto jen v součtech tabulky Sezóny vedle sebe.</p>
+</section>
+
+<section class="eb-card" id="goly-zapasy" data-embeddable data-source="vyber">
+<h2 class="eb-h2">Góly zápas po zápase</h2>
+<p class="eb-m">Nahoru vstřelené, dolů obdržené, od nejstaršího zápasu. Graf lze posouvat do strany. Reaguje na všechny filtry nahoře.</p>
+<div class="eb-l"><span><i style="background:var(--eb0)"></i>Vstřelené</span><span><i style="background:var(--eb1)"></i>Obdržené</span></div>
+<div class="eb-c" style="overflow-x:auto" data-draw="ch-goly"></div>
+</section>
+
+<section class="eb-card" id="sezony-karta">
+<h2 class="eb-h2">Sezóny vedle sebe</h2>
+<p class="eb-m">Konečné tabulky, u rozehrané sezóny průběžný stav. Sezóny 2019/20 a 2020/21 se nedohrály. Graf ukazuje góly na zápas.</p>
+<div class="eb-2">
+<div class="eb-s" style="max-height:none"><table class="eb-tb" data-source="sezony" data-row-key="sezona"><thead><tr><th data-field="sezona">Sezóna</th><th data-field="trida">Třída</th><th class="r" data-field="misto">Místo</th><th class="r" data-field="z">Z</th><th class="r" data-field="v">V</th><th class="r" data-field="r">R</th><th class="r" data-field="p">P</th><th class="r" data-field="skore">Skóre</th><th class="r" data-field="body">Body</th></tr></thead><tbody data-draw="t-sezony"></tbody></table></div>
+<div id="prumery" data-embeddable data-source="sezony">
+<div class="eb-l"><span><i style="background:var(--eb0)"></i>Vstřelené na zápas</span><span><i style="background:var(--eb1)"></i>Obdržené na zápas</span></div>
+<div class="eb-c" data-draw="ch-sezony"></div>
+</div>
+</div>
+</section>
+
+<section class="eb-card" id="vyvoj-bodu" data-embeddable data-source="body_vyvoj">
+<h2 class="eb-h2">Jak přibývaly body</h2>
+<p class="eb-m">Součet bodů po zápasech se známým výsledkem. Zvýrazněná je sezóna z filtru, jinak nejnovější. Ostatní sezóny se ukážou po najetí na čáru.</p>
+<div class="eb-c" data-draw="ch-body"></div>
+</section>
+
+<section class="eb-card" id="hraci-karta">
+<h2 class="eb-h2">Hráči a góly</h2>
+<p class="eb-m">Góly a karty za celé sezóny. Reaguje na filtr sezóny a na filtry tady, ne na soupeře, výsledek a roli. Po kliknutí na hráče v grafu se nahoře vyfiltrují zápasy, ve kterých skóroval.</p>
+<div class="eb-f" style="margin-bottom:18px">
+<label>Hledat hráče<input id="f-hrac" class="eb-p2" data-p="hrac" type="search" autocomplete="off" placeholder="Jméno nebo příjmení"></label>
+<label>Nejméně gólů<select class="dash-select eb-p1" id="f-min" data-p="min"><option value="0">Bez omezení</option><option value="1">1 a více</option><option value="2">2 a více</option><option value="3">3 a více</option><option value="5">5 a více</option><option value="10">10 a více</option><option value="50">50 a více</option></select></label>
+<label>Karty<select class="dash-select eb-p1" id="f-karty" data-p="karty"><option value="">Všichni hráči</option><option value="zk">Se žlutou kartou</option><option value="ck">S červenou kartou</option><option value="0">Bez karet</option></select></label>
+<label>Řadit podle<select class="dash-select eb-p1" id="f-razeni" data-p="razeni"><option value="goly">Gólů</option><option value="zk">Žlutých karet</option><option value="sezon">Počtu sezón</option><option value="hrac">Příjmení</option></select></label>
+</div>
+<div class="eb-2">
+<div id="strelci" data-embeddable data-source="hraci_vyber">
+<div class="eb-c" data-draw="ch-hraci"></div>
+</div>
+<div class="eb-s"><table class="eb-tb" id="tab-hraci" data-source="hraci_vyber" data-row-key="hrac"><thead><tr><th data-field="hrac">Hráč</th><th class="r" data-field="goly">Góly</th><th class="r" data-field="podil">% gólů týmu</th><th class="r" data-field="zk">ŽK</th><th class="r" data-field="ck">ČK</th><th class="r" data-field="sezon">Sezóny</th></tr></thead><tbody data-draw="t-hraci"></tbody></table></div>
+</div>
+<h3 class="eb-h2" id="matice" style="margin-top:28px;font-size:17px">Góly hráčů po sezónách</h3>
+<p class="eb-m">Čím sytější pole, tím víc gólů. Prázdné pole znamená, že hráč v sezóně není mezi střelci ani v seznamu hráčů.</p>
+<div class="eb-s" data-draw="matice" data-source="hraci_vyber"></div>
+</section>
+
+<div class="eb-2">
+<section class="eb-card" id="souperi-karta">
+<h2 class="eb-h2">Bilance se soupeři</h2>
+<p class="eb-m">Reaguje na filtry nahoře. Řazeno podle bodů na zápas.</p>
+<div class="eb-s"><table class="eb-tb" data-source="souperi" data-row-key="souper"><thead><tr><th data-field="souper">Soupeř</th><th class="r" data-field="z">Z</th><th class="r" data-field="v">V</th><th class="r" data-field="r">R</th><th class="r" data-field="p">P</th><th class="r" data-field="skore">Skóre</th></tr></thead><tbody data-draw="t-souperi"></tbody></table></div>
+</section>
+<section class="eb-card" id="tabulka-karta">
+<h2 class="eb-h2">Ligová tabulka <span data-draw="liga-s">—</span></h2>
+<p class="eb-m">Sezóna z filtru, jinak nejnovější. Poslední dvě sezóny jsou spočítané z výsledků všech zápasů, při shodě bodů podle rozdílu skóre.</p>
+<div class="eb-s"><table class="eb-tb" data-source="liga" data-row-key="tym"><thead><tr><th class="r" data-field="misto">#</th><th data-field="tym">Tým</th><th class="r" data-field="z">Z</th><th class="r" data-field="v">V</th><th class="r" data-field="r">R</th><th class="r" data-field="p">P</th><th class="r" data-field="skore">Skóre</th><th class="r" data-field="body">Body</th></tr></thead><tbody data-draw="t-liga"></tbody></table></div>
+</section>
+</div>
+
+<section class="eb-card" id="zapasy-karta">
+<h2 class="eb-h2">Všechny zápasy</h2>
+<p class="eb-m">Reaguje na filtry nahoře. Skóre je z pohledu Elišky B. „Do“ u data znamená den vydání zpravodaje, přesný den zápasu v něm není.</p>
+<div class="eb-s"><table class="eb-tb" data-source="vyber" data-row-key="id"><thead><tr><th data-field="datum">Datum</th><th data-field="sezona">Sezóna</th><th class="r" data-field="kolo">Kolo</th><th data-field="souper">Soupeř</th><th data-field="role">Role</th><th class="r" data-field="skore">Skóre</th><th data-field="vysledek">Výsledek</th><th data-field="strelci">Střelci Elišky B</th><th>Zdroj</th></tr></thead><tbody data-draw="t-zapasy"></tbody></table></div>
+</section>
+
+<section class="eb-card" id="o-datech">
+<h2 class="eb-h2">Odkud data jsou</h2>
+<p class="eb-p">Sezóny 2017/18 až 2024/25 pocházejí z týdenních zpravodajů na futsalbrno2.cz, sezóny 2025/26 a 2026/27 z fotbal.cz.</p>
+<p class="eb-m" style="margin:10px 0 0">Zpravodaje uvádějí u střelců většinou jen příjmení. Góly hráčů v sezóně 2024/25 odpovídají konečné tabulce střelců. V sezóně 2022/23 chybí góly ze čtyř zápasů bez výsledku. Křestní jména jsou doplněná podle soupisek a pozdějších sezón, takže u staršího jmenovce může jít o jiného člověka. Karty jsou započítané tak, jak je zpravodaj uvedl. V posledních dvou sezónách zdroj uvádí góly jen souhrnně za sezónu, proto u zápasů střelci chybí. Filtr „Skóroval hráč“ tam najde jediný zápas, 7. 6. 2026 s Deportivem.</p>
+</section>
+</div>
+<script>
+const P = () => ({sezona: '', souper: '', vysledek: '', role: '', strelec: '', hrac: '', min: '0', karty: '', razeni: 'goly', ...dash.params()});
+const ok = (id) => dash.data(id).status === 'ok';
+const cz = (n) => (typeof n === 'number' ? String(n).replace('.', ',') : n);
+const dat = (s) => { const [y, m, d] = s.split('-').map(Number); return `${d}. ${m}. ${y}`; };
+
+dash.calc('vyber', {inputs: ['zapasy', 'goly'], title: 'Vybrané zápasy', description: 'Zápasy Elišky B po použití filtrů nahoře.', fn: (zapasy, goly) => {
+  const p = dash.params(), s = new Set(goly.filter((g) => g.hrac === p.strelec).map((g) => g.zapas));
+  return zapasy.filter((z) => ['sezona', 'souper', 'vysledek', 'role'].every((k) => !p[k] || z[k] === p[k]) && (!p.strelec || s.has(z.id)))
+    .map((z) => ({id: z.id, sezona: z.sezona, poradi: +z.poradi, kolo: z.kolo || '', strelci: z.strelci || 'jen součet za sezónu', datum: z.datum, cas: z.cas, souper: z.souper, role: z.role, g: +z.vstrelene, o: +z.obdrzene, skore: `${z.vstrelene}:${z.obdrzene}`, vysledek: z.vysledek, body: +z.body, odkaz: z.odkaz}))
+    .sort((a, b) => (a.sezona === b.sezona ? a.poradi - b.poradi : a.sezona < b.sezona ? -1 : 1));
+}});
+dash.calc('chybi', {inputs: ['zapasy', 'tabulky'], title: 'Zápasy bez výsledku', description: 'Odehrané zápasy podle tabulek minus zápasy se známým výsledkem.', fn: (zapasy, tabulky) => [{zapasy: tabulky.filter((t) => t.tym === 'Eliška B').reduce((a, t) => a + +t.z, 0) - zapasy.length}]});
+dash.calc('souhrn', {inputs: ['vyber'], title: 'Souhrn výběru', description: 'Počty a průměry ze zápasů ve výběru.', fn: (vyber) => {
+  const n = vyber.length, c = (v) => vyber.filter((z) => z.vysledek === v).length, s = (k) => vyber.reduce((a, z) => a + z[k], 0);
+  const avg = (x) => (n ? Math.round(x / n * 10) / 10 : 0);
+  return [{zapasy: n, vyhry: c('výhra'), remizy: c('remíza'), prohry: c('prohra'), vstrelene: s('g'), obdrzene: s('o'), vstrelene_na_zapas: avg(s('g')), obdrzene_na_zapas: avg(s('o'))}];
+}});
+dash.calc('sezony', {inputs: ['tabulky'], title: 'Sezóny Elišky B', description: 'Řádek Elišky B z tabulky každé sezóny.', fn: (tabulky) =>
+  tabulky.filter((t) => t.tym === 'Eliška B').map((t) => ({sezona: t.sezona, trida: t.trida, misto: +t.misto, z: +t.z, v: +t.v, r: +t.r, p: +t.p, skore: `${t.vstrelene}:${t.obdrzene}`, body: +t.body, gz: Math.round(t.vstrelene / t.z * 10) / 10, oz: Math.round(t.obdrzene / t.z * 10) / 10})).sort((a, b) => (a.sezona < b.sezona ? 1 : -1))});
+dash.calc('liga', {inputs: ['tabulky'], title: 'Tabulka vybrané sezóny', description: 'Vybraná sezóna, bez výběru nejnovější.', fn: (tabulky) => {
+  const s = dash.params().sezona || tabulky.map((t) => t.sezona).sort().pop();
+  return tabulky.filter((t) => t.sezona === s).map((t) => ({sezona: s, trida: t.trida, misto: +t.misto, tym: t.tym, z: +t.z, v: +t.v, r: +t.r, p: +t.p, skore: `${t.vstrelene}:${t.obdrzene}`, body: +t.body})).sort((a, b) => a.misto - b.misto);
+}});
+dash.calc('body_vyvoj', {inputs: ['zapasy'], title: 'Vývoj bodů', description: 'Průběžný součet bodů po zápasech v každé sezóně.', fn: (zapasy) => {
+  const sum = {};
+  return zapasy.map((z) => ({...z, n: +z.poradi})).sort((a, b) => (a.sezona === b.sezona ? a.n - b.n : a.sezona < b.sezona ? -1 : 1))
+    .map((z) => ({klic: z.id, sezona: z.sezona, n: z.n, celkem: (sum[z.sezona] = (sum[z.sezona] || 0) + +z.body), datum: z.datum, souper: z.souper, skore: `${z.vstrelene}:${z.obdrzene}`}));
+}});
+dash.calc('hraci_souhrn', {inputs: ['hraci'], title: 'Hráči v sezóně', description: 'Součet gólů a karet hráče za vybranou sezónu nebo za všechny.', fn: (hraci) => {
+  const f = dash.params().sezona, m = new Map(), rows = hraci.filter((h) => !f || h.sezona === f), all = rows.reduce((a, h) => a + +h.goly, 0);
+  for (const h of rows) {
+    const x = m.get(h.hrac) || {hrac: h.hrac, goly: 0, podil: 0, zk: 0, ck: 0, sezon: 0, po: {}};
+    x.goly += +h.goly; x.zk += +h.zk; x.ck += +h.ck; x.sezon += 1; x.po[h.sezona] = +h.goly; m.set(h.hrac, x);
+  }
+  return [...m.values()].map((x) => ({...x, podil: all ? Math.round(x.goly / all * 100) : 0})).sort((a, b) => b.goly - a.goly);
+}});
+dash.calc('top', {inputs: ['hraci_souhrn'], title: 'Nejlepší střelec', description: 'Hráč s nejvíce góly ve vybrané sezóně.', fn: (hraci_souhrn) => hraci_souhrn.slice(0, 1).map((h) => ({hrac: h.hrac, goly: h.goly}))});
+dash.calc('hraci_vyber', {inputs: ['hraci_souhrn'], title: 'Vybraní hráči', description: 'Hráči po použití filtrů v části Hráči a góly.', fn: (hraci_souhrn) => {
+  const p = dash.params(), norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const q = norm(p.hrac), key = p.razeni || 'goly', last = (h) => h.hrac.split(' ').pop();
+  return hraci_souhrn.filter((h) => norm(h.hrac).includes(q) && h.goly >= +(p.min || 0) && (!p.karty || (p.karty === '0' ? !h.zk && !h.ck : h[p.karty] > 0)))
+    .sort((a, b) => (key === 'hrac' ? 0 : b[key] - a[key]) || (key === 'hrac' ? 0 : b.goly - a.goly) || last(a).localeCompare(last(b), 'cs'));
+}});
+dash.calc('souperi', {inputs: ['vyber'], title: 'Bilance se soupeři', description: 'Zápasy ve výběru sečtené podle soupeře.', fn: (vyber) => {
+  const m = new Map();
+  for (const z of vyber) {
+    const x = m.get(z.souper) || {souper: z.souper, z: 0, v: 0, r: 0, p: 0, g: 0, o: 0, b: 0};
+    x.z++; x[z.vysledek === 'výhra' ? 'v' : z.vysledek === 'remíza' ? 'r' : 'p']++; x.g += z.g; x.o += z.o; x.b += z.body; m.set(z.souper, x);
+  }
+  return [...m.values()].map((x) => ({...x, skore: `${x.g}:${x.o}`})).sort((a, b) => b.b / b.z - a.b / a.z || (b.g - b.o) / b.z - (a.g - a.o) / a.z);
+}});
+
+// Ovládání
+const set = (k, v) => dash.setParams({[k]: v});
+document.querySelectorAll('.eb').forEach((e) => { e.style.setProperty('--eb0', dash.colors[0]); e.style.setProperty('--eb1', dash.colors[1]); });
+document.querySelectorAll('.eb-p1').forEach((e) => e.addEventListener('change', () => set(e.dataset.p, e.value)));
+document.querySelectorAll('.eb-p2').forEach((e) => e.addEventListener('input', () => set(e.dataset.p, e.value)));
+document.querySelectorAll('.eb-reset').forEach((e) => e.addEventListener('click', () => dash.resetParams()));
+dash.onData(() => { const p = P(); document.querySelectorAll('.eb-p1,.eb-p2').forEach((e) => { if (document.activeElement !== e || e.tagName === 'SELECT') e.value = p[e.dataset.p]; }); });
+const choices = (k, all, dir) => (sel) => {
+  const g = dash.data('zapasy'), v = [...new Set((g.status === 'ok' ? g.data : []).map((r) => r[k]))].sort((a, b) => dir * a.localeCompare(b, 'cs'));
+  sel.replaceChildren(new Option(all, ''), ...v.map((x) => new Option(x, x)));
+  sel.value = P()[k]; sel.onchange = () => set(k, sel.value);
+};
+dash.draw('f-sezona', choices('sezona', 'Všechny', -1));
+dash.draw('f-souper', choices('souper', 'Všichni', 1));
+dash.draw('f-strelec', (sel) => {
+  const g = dash.data('goly'), v = [...new Set((g.status === 'ok' ? g.data : []).map((x) => x.hrac))].sort((a, b) => a.split(' ').pop().localeCompare(b.split(' ').pop(), 'cs'));
+  const s = P().strelec; if (s && !v.includes(s)) v.push(s);
+  sel.replaceChildren(new Option('Kdokoli', ''), ...v.map((x) => new Option(x, x)));
+  sel.value = s; sel.onchange = () => set('strelec', sel.value);
+});
+
+// Čísla
+const one = (el) => { const d = dash.data(el.dataset.source); el.textContent = d.status === 'ok' && d.data.length ? cz(d.data[0][el.dataset.field]) : '—'; };
+dash.draw('k', one); dash.draw('top', one); dash.draw('topg', one);
+dash.draw('rozsah', (el) => { el.textContent = ok('sezony') ? dash.data('sezony').data.map((s) => s.sezona).filter((s, i, a) => i === 0 || i === a.length - 1).reverse().join(' až ') : '—'; });
+dash.draw('liga-s', (el) => { const d = dash.data('liga'); el.textContent = d.status === 'ok' && d.data.length ? `${d.data[0].trida} třída ${d.data[0].sezona}` : '—'; });
+
+// Tabulky
+const msg = (el, t) => { el.replaceChildren(); d3.select(el).append(el.tagName === 'TBODY' ? 'tr' : 'p').append(el.tagName === 'TBODY' ? 'td' : 'span').attr('colspan', 10).attr('class', 'eb-e').text(t); };
+const table = (name, src, key, cols) => dash.draw(name, (el) => {
+  const d = dash.data(src);
+  if (d.status === 'error') return msg(el, 'Data se nepodařilo načíst.');
+  if (d.status !== 'ok') return el.replaceChildren();
+  if (!d.data.length) return msg(el, 'Tomuto výběru nic neodpovídá.');
+  el.replaceChildren();
+  const tr = d3.select(el).selectAll('tr').data(d.data).join('tr').attr('data-key', (r) => encodeURIComponent(r[key])).classed('us', (r) => r.tym === 'Eliška B');
+  cols.forEach(([c, right, f]) => { const td = tr.append('td').classed('r', !!right); if (f) td.each(function (r) { f(d3.select(this), r); }); else td.text((r) => cz(r[c])); });
+});
+table('t-sezony', 'sezony', 'sezona', [['sezona'], ['trida'], ['misto', 1], ['z', 1], ['v', 1], ['r', 1], ['p', 1], ['skore', 1], ['body', 1]]);
+table('t-liga', 'liga', 'tym', [['misto', 1], ['tym'], ['z', 1], ['v', 1], ['r', 1], ['p', 1], ['skore', 1], ['body', 1]]);
+table('t-souperi', 'souperi', 'souper', [['souper'], ['z', 1], ['v', 1], ['r', 1], ['p', 1], ['skore', 1]]);
+table('t-hraci', 'hraci_vyber', 'hrac', [['hrac'], ['goly', 1], ['podil', 1], ['zk', 1], ['ck', 1], ['sezon', 1]]);
+table('t-zapasy', 'vyber', 'id', [['datum', 0, (c, r) => c.text((r.cas ? '' : 'do ') + dat(r.datum))], ['sezona'], ['kolo', 1], ['souper'], ['role'], ['skore', 1], ['vysledek'], ['strelci', 0, (c, r) => c.style('white-space', 'normal').style('min-width', '220px').text(r.strelci)],
+  ['', 0, (c, r) => { if (/^https?:\/\//.test(r.odkaz)) c.append('a').attr('href', r.odkaz).attr('target', '_blank').attr('rel', 'noopener').text('otevřít'); }]]);
+
+// Grafy
+const chart = (name, src, fn, wide) => dash.draw(name, (el) => {
+  const d = dash.data(src);
+  if (d.status === 'error') return msg(el, 'Data se nepodařilo načíst.');
+  if (d.status !== 'ok') return el.replaceChildren();
+  if (!d.data.length) return msg(el, 'Tomuto výběru nic neodpovídá.');
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('role', 'img'), tip = d3.select(el).append('div').attr('class', 'eb-t');
+  const show = (x, y, t) => { tip.text(t).style('opacity', 1); const w = tip.node().offsetWidth, h = tip.node().offsetHeight; tip.style('left', `${Math.max(0, Math.min(Math.max(el.clientWidth, el.scrollWidth) - w, x - w / 2))}px`).style('top', `${Math.max(0, y - h - 10)}px`); };
+  fn(svg, d.data, wide ? Math.max(el.clientWidth, d.data.length * 7 + 40) : el.clientWidth, show, () => tip.style('opacity', 0));
+});
+chart('ch-goly', 'vyber', (svg, rows, W, show, hide) => {
+  const H = 300, m = {l: 30, r: 4, t: 18, b: 18}, up = Math.max(1, d3.max(rows, (r) => r.g)), dn = Math.max(1, d3.max(rows, (r) => r.o));
+  svg.attr('height', H).style('width', `${W}px`).attr('viewBox', `0 0 ${W} ${H}`).attr('aria-label', 'Vstřelené a obdržené góly v jednotlivých zápasech');
+  const y = d3.scaleLinear([-dn, up], [H - m.b, m.t]), x = d3.scaleBand(rows.map((r) => r.id), [m.l, W - m.r]).padding(0.25), bw = Math.min(26, x.bandwidth());
+  svg.append('g').selectAll('g').data(y.ticks(6).filter(Number.isInteger)).join('g').attr('transform', (t) => `translate(0,${y(t)})`).call((g) => {
+    g.append('line').attr('x1', m.l).attr('x2', W - m.r).style('stroke', (t) => (t ? 'var(--cds-chart-grid)' : 'var(--cds-chart-axis)'));
+    g.append('text').attr('x', m.l - 8).attr('dy', '.35em').attr('text-anchor', 'end').text((t) => Math.abs(t));
+  });
+  const g = svg.append('g').selectAll('g').data(rows).join('g').attr('transform', (r) => `translate(${x(r.id) + (x.bandwidth() - bw) / 2},0)`);
+  g.append('rect').attr('width', bw).attr('y', (r) => y(r.g)).attr('height', (r) => Math.max(0, y(0) - y(r.g) - 1)).attr('rx', Math.min(3, bw / 3)).style('fill', dash.colors[0]);
+  g.append('rect').attr('width', bw).attr('y', y(0) + 1).attr('height', (r) => Math.max(0, y(-r.o) - y(0) - 1)).attr('rx', Math.min(3, bw / 3)).style('fill', dash.colors[1]);
+  let prev = '', lastX = -99;
+  rows.forEach((r) => { if (r.sezona !== prev) { prev = r.sezona; const px = x(r.id); if (px - lastX > 52) { lastX = px; svg.append('text').attr('x', Math.min(px, W - 50)).attr('y', 11).text(r.sezona); } if (px > m.l + 10) svg.append('line').attr('x1', px - x.step() * 0.125).attr('x2', px - x.step() * 0.125).attr('y1', 2).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '3 3'); } });
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(r.id) - x.step() * 0.125).attr('width', x.step()).attr('y', 0).attr('height', H).style('fill', 'transparent')
+    .on('pointerenter pointerdown', (e, r) => show(x(r.id) + x.bandwidth() / 2, Math.max(90, y(r.g)), `${r.souper}\n${r.skore}, ${r.vysledek}\n${r.cas ? '' : 'do '}${dat(r.datum)}${r.strelci.startsWith('jen') ? '' : `\n${r.strelci}`}`)).on('pointerleave', hide);
+}, true);
+chart('ch-body', 'body_vyvoj', (svg, rows, W, show, hide) => {
+  const H = 260, S = d3.groups(rows, (r) => r.sezona), m = {l: 28, r: 58, t: 12, b: 36}, nMax = Math.max(2, d3.max(rows, (r) => r.n)), bMax = Math.max(3, d3.max(rows, (r) => r.celkem));
+  svg.attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('aria-label', 'Průběžný součet bodů v sezónách');
+  const x = d3.scaleLinear([1, nMax], [m.l, W - m.r]), y = d3.scaleLinear([0, bMax], [H - m.b, m.t]);
+  svg.append('g').selectAll('g').data(y.ticks(5).filter(Number.isInteger)).join('g').attr('transform', (t) => `translate(0,${y(t)})`).call((g) => { g.append('line').attr('x1', m.l).attr('x2', W - m.r).style('stroke', 'var(--cds-chart-grid)'); g.append('text').attr('x', m.l - 8).attr('dy', '.35em').attr('text-anchor', 'end').text((t) => t); });
+  svg.append('g').selectAll('text').data(x.ticks(Math.min(nMax, 7)).filter((t) => Number.isInteger(t) && t > 0)).join('text').attr('x', (t) => x(t)).attr('y', H - 20).attr('text-anchor', 'middle').text((t) => t);
+  svg.append('text').attr('x', (m.l + W - m.r) / 2).attr('y', H - 3).attr('text-anchor', 'middle').text('odehrané zápasy');
+  const cur = P().sezona || S[S.length - 1][0], line = d3.line((r) => x(r.n), (r) => y(r.celkem));
+  const paths = svg.append('g').attr('fill', 'none').selectAll('path').data(S).join('path').attr('d', (s) => line(s[1]));
+  const lab = svg.append('g').selectAll('text').data(S).join('text').attr('class', 'n h').attr('x', (s) => x(s[1][s[1].length - 1].n) + 8).attr('y', (s) => y(s[1][s[1].length - 1].celkem)).attr('dy', '.35em').text((s) => s[0]);
+  const mark = (h) => {
+    paths.style('stroke', (s) => (s[0] === h || s[0] === cur ? dash.colors[0] : 'var(--cds-chart-muted, #b5b5b5)')).attr('stroke-width', (s) => (s[0] === cur ? 3 : s[0] === h ? 2.5 : 1.5));
+    lab.style('opacity', (s) => (s[0] === (h || cur) ? 1 : 0));
+  };
+  mark();
+  const dot = svg.append('circle').attr('r', 5).style('opacity', 0).style('stroke', 'var(--color-panel)').attr('stroke-width', 2);
+  svg.append('rect').attr('width', W).attr('height', H).style('fill', 'transparent').on('pointermove pointerdown', (ev) => {
+    const [px, py] = d3.pointer(ev), r = d3.least(rows, (q) => Math.hypot(x(q.n) - px, y(q.celkem) - py));
+    dot.attr('cx', x(r.n)).attr('cy', y(r.celkem)).style('fill', dash.colors[0]).style('opacity', 1); mark(r.sezona);
+    show(x(r.n), y(r.celkem), `${r.sezona}, ${r.n}. zápas\nBody celkem: ${r.celkem}\n${r.souper} ${r.skore}`);
+  }).on('pointerleave', () => { hide(); mark(); dot.style('opacity', 0); });
+});
+chart('ch-sezony', 'sezony', (svg, all, W, show, hide) => {
+  const rows = all, rh = 38, L = 62, x = d3.scaleLinear([0, d3.max(rows, (r) => Math.max(r.gz, r.oz))], [0, W - L - 36]);
+  svg.attr('height', rows.length * rh).attr('viewBox', `0 0 ${W} ${rows.length * rh}`).attr('aria-label', 'Vstřelené a obdržené góly na zápas v sezónách');
+  const g = svg.selectAll('g').data(all).join('g').attr('transform', (r, i) => `translate(0,${i * rh})`);
+  g.append('text').attr('class', 'n').attr('y', rh / 2).attr('dy', '.35em').text((r) => r.sezona);
+  [['gz', 0, 5], ['oz', 1, 20]].forEach(([k, c, y]) => {
+    g.append('rect').attr('x', L).attr('y', y).attr('height', 13).attr('rx', 3).attr('width', (r) => x(r[k])).style('fill', dash.colors[c]);
+    g.append('text').attr('x', (r) => L + x(r[k]) + 5).attr('y', y + 6.5).attr('dy', '.35em').text((r) => cz(r[k]));
+  });
+  g.append('rect').attr('width', W).attr('height', rh).style('fill', 'transparent').on('pointerenter pointerdown', (e, r) => show(W / 2, all.indexOf(r) * rh, `${r.sezona}, ${r.trida} třída\nSkóre ${r.skore}, ${r.misto}. místo`)).on('pointerleave', hide);
+});
+dash.draw('matice', (el) => {
+  const d = dash.data('hraci_vyber'), h = dash.data('hraci');
+  if (d.status !== 'ok' || h.status !== 'ok') return el.replaceChildren();
+  if (!d.data.length) return msg(el, 'Tomuto výběru nic neodpovídá.');
+  el.replaceChildren();
+  const f = P().sezona, S = [...new Set(h.data.map((x) => x.sezona))].sort().filter((s) => !f || s === f), max = d3.max(d.data, (r) => d3.max(S, (s) => r.po[s] || 0)) || 1;
+  const tb = d3.select(el).append('table').attr('class', 'eb-tb'), hd = tb.append('thead').append('tr');
+  hd.append('th').text('Hráč'); S.forEach((s) => hd.append('th').attr('class', 'r').text(s));
+  const tr = tb.append('tbody').selectAll('tr').data(d.data).join('tr'); tr.append('td').text((r) => r.hrac);
+  S.forEach((s) => tr.append('td').attr('class', 'r').text((r) => r.po[s] ?? '').style('background', (r) => (r.po[s] ? `color-mix(in srgb, ${dash.colors[0]} ${Math.round(8 + 47 * Math.sqrt(r.po[s] / max))}%, transparent)` : null)));
+});
+chart('ch-hraci', 'hraci_vyber', (svg, all, W, show, hide) => {
+  const rows = all.filter((r) => r.goly > 0).slice(0, 20), rh = 28, H = Math.max(40, rows.length * rh + 4);
+  svg.attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('aria-label', 'Góly hráčů');
+  if (!rows.length) return svg.append('text').attr('x', 0).attr('y', 20).text('Nikdo z vybraných hráčů nemá gól.');
+  const lab = svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'n').attr('y', (r, i) => i * rh + rh / 2).attr('dy', '.35em').text((r) => r.hrac);
+  const L = Math.min(W * 0.5, d3.max(lab.nodes(), (n) => n.getComputedTextLength()) + 10), x = d3.scaleLinear([0, d3.max(rows, (r) => r.goly)], [0, W - L - 30]);
+  rows.forEach((r, i) => {
+    svg.append('rect').attr('x', L).attr('y', i * rh + 5).attr('height', rh - 10).attr('width', Math.max(2, x(r.goly))).attr('rx', 3).style('fill', dash.colors[0]);
+    svg.append('text').attr('class', 'n').attr('x', L + x(r.goly) + 5).attr('y', i * rh + rh / 2).attr('dy', '.35em').text(r.goly);
+    svg.append('rect').attr('y', i * rh).attr('width', W).attr('height', rh).style('fill', 'transparent').style('cursor', 'pointer').on('click', () => set('strelec', P().strelec === r.hrac ? '' : r.hrac))
+      .on('pointerenter pointerdown', () => show(L + x(r.goly) / 2, i * rh + 4, [r.hrac, ...Object.keys(r.po).sort().map((s) => `${s}: góly ${r.po[s]}`), `ŽK ${r.zk}, ČK ${r.ck}`].join('\n'))).on('pointerleave', hide);
+  });
+});
+</script>

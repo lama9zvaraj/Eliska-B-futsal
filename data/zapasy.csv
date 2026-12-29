@@ -1,0 +1,228 @@
+id,sezona,poradi,kolo,datum,cas,souper,role,vstrelene,obdrzene,vysledek,body,divaci,odkaz,strelci
+2017-18-1,2017/18,1,1/2,2017-09-03,,Restart,domácí,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/423/futsalovy-informacni-servis-3-9-2017/,"Petr Minařík 2, Michal Kalvoda 2"
+2017-18-2,2017/18,2,1/2,2017-09-03,,Inter,domácí,4,3,výhra,3,,http://www.futsalbrno2.cz/detail/423/futsalovy-informacni-servis-3-9-2017/,"Petr Minařík 3, Jan Zvara"
+2017-18-3,2017/18,3,5,2017-09-25,,Poclain,domácí,9,3,výhra,3,,http://www.futsalbrno2.cz/detail/427/futsalovy-informacni-servis-25-9-2017/,"Petr Minařík 4, Ladislav Hofr, Jakub Jeřábek, Marek Šebesta, Jan Zvara, Zbyněk Sabela"
+2017-18-4,2017/18,4,5,2017-09-25,,Escobar,domácí,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/427/futsalovy-informacni-servis-25-9-2017/,"Michal Kalvoda, Ladislav Hofr, Sycha"
+2017-18-5,2017/18,5,6/7,2017-10-02,,Deportivo,domácí,2,8,prohra,0,,http://www.futsalbrno2.cz/detail/428/futsalovy-informacni-servis-2-10-2017/,"Petr Minařík, Michal Kalvoda"
+2017-18-6,2017/18,6,6/7,2017-10-02,,U Boba B,domácí,1,3,prohra,0,,http://www.futsalbrno2.cz/detail/428/futsalovy-informacni-servis-2-10-2017/,Petr Minařík
+2017-18-7,2017/18,7,8/9,2017-10-16,,Juve,domácí,4,1,výhra,3,,http://www.futsalbrno2.cz/detail/436/futsalovy-informacni-servis-16-10-2017/,"Petr Minařík 3, Jakub Jeřábek"
+2017-18-8,2017/18,8,8/9,2017-10-16,,Sokolnice C,domácí,4,8,prohra,0,,http://www.futsalbrno2.cz/detail/436/futsalovy-informacni-servis-16-10-2017/,"Jakub Jeřábek, Petr Minařík, Michal Kalvoda, Zbyněk Sabela"
+2017-18-9,2017/18,9,10,2017-10-23,,Attack,domácí,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/437/futsalovy-informacni-servis-23-10-2017/,Petr Minařík 3
+2017-18-10,2017/18,10,10,2017-10-23,,Svážná,domácí,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/437/futsalovy-informacni-servis-23-10-2017/,"Petr Minařík 3, Jan Zvara"
+2017-18-11,2017/18,11,13,2017-11-06,,Stones B,hosté,0,3,prohra,0,,http://www.futsalbrno2.cz/detail/441/futsalovy-informacni-servis-6-11-2017/,bez gólu
+2017-18-12,2017/18,12,13,2017-11-06,,Jezdci,hosté,4,4,remíza,1,,http://www.futsalbrno2.cz/detail/441/futsalovy-informacni-servis-6-11-2017/,"Michal Kalvoda 2, Petr Minařík, Jan Zvara"
+2017-18-13,2017/18,13,14/15,2018-04-09,,Inter,hosté,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/464/futsalovy-informacni-servis-9-4-2018-2-cast/,"Petr Minařík 3, Michal Okleštěk"
+2017-18-14,2017/18,14,14/15,2018-04-09,,Restart,hosté,2,3,prohra,0,,http://www.futsalbrno2.cz/detail/464/futsalovy-informacni-servis-9-4-2018-2-cast/,"Petr Minařík, Michal Okleštěk"
+2017-18-15,2017/18,15,18,2018-04-30,,Escobar,hosté,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/472/futsalovy-informacni-servis-30-4-2018/,"Michal Kalvoda, Sycha, Marek Šebesta"
+2017-18-16,2017/18,16,18,2018-04-30,,Poclain,hosté,6,4,výhra,3,,http://www.futsalbrno2.cz/detail/472/futsalovy-informacni-servis-30-4-2018/,"Jakub Jeřábek 2, Petr Minařík 2, Michal Okleštěk 2"
+2017-18-17,2017/18,17,19/20,2018-05-07,,Juniors,hosté,3,4,prohra,0,,http://www.futsalbrno2.cz/detail/473/futsalovy-informacni-servis-7-5-2018-1-cast/,"Michal Okleštěk 2, Jakub Jeřábek"
+2017-18-18,2017/18,18,19/20,2018-05-07,,Deportivo,hosté,1,4,prohra,0,,http://www.futsalbrno2.cz/detail/473/futsalovy-informacni-servis-7-5-2018-1-cast/,Michal Okleštěk
+2017-18-19,2017/18,19,21/22,2018-05-14,,Sokolnice C,hosté,6,3,výhra,3,,http://www.futsalbrno2.cz/detail/475/futsalovy-informacni-servis-14-5-2018-1-cast/,"Petr Minařík 2, Zbyněk Sabela, Marek Šebesta, Sycha, Patrik Buček"
+2017-18-20,2017/18,20,21/22,2018-05-14,,Juve,hosté,12,1,výhra,3,,http://www.futsalbrno2.cz/detail/475/futsalovy-informacni-servis-14-5-2018-1-cast/,"Petr Minařík 2, Marek Šebesta 2, Jan Zvara 2, Martin Pivko, Jakub Jeřábek, Zbyněk Sabela, Sycha, Michal Okleštěk, Michal Kalvoda"
+2017-18-21,2017/18,21,23,2018-05-28,,Svážná,hosté,3,3,remíza,1,,http://www.futsalbrno2.cz/detail/479/futsalovy-informacni-servis-28-5-2018-2-cast/,"Michal Kalvoda 2, Jakub Jeřábek"
+2017-18-22,2017/18,22,23,2018-05-28,,Attack,hosté,6,4,výhra,3,,http://www.futsalbrno2.cz/detail/479/futsalovy-informacni-servis-28-5-2018-2-cast/,"Petr Minařík 2, Michal Kalvoda, Jakub Jeřábek, Michal Okleštěk, Sycha"
+2017-18-23,2017/18,23,24/25,2018-06-04,,Stones B,domácí,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/480/futsalovy-informacni-servis-4-6-2018-1-cast/,"Petr Minařík 2, Patrik Buček"
+2017-18-24,2017/18,24,24/25,2018-06-04,,Jezdci,domácí,3,3,remíza,1,,http://www.futsalbrno2.cz/detail/480/futsalovy-informacni-servis-4-6-2018-1-cast/,"Patrik Buček 2, Petr Minařík"
+2017-18-25,2017/18,25,26,2018-06-16,,U Boba B,hosté,5,2,výhra,3,,http://www.futsalbrno2.cz/detail/484/futsalovy-informacni-servis-16-6-2018/,"Petr Minařík, Michal Kalvoda, Michal Okleštěk, Martin Pivko, Sycha"
+2018-19-1,2018/19,1,1/2,2018-09-10,,Restart,domácí,5,1,výhra,3,,http://www.futsalbrno2.cz/detail/490/futsalovy-informacni-servis-10-9-2018/,"Petr Minařík 4, Jakub Jeřábek"
+2018-19-2,2018/19,2,1/2,2018-09-10,,Citizens,domácí,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/490/futsalovy-informacni-servis-10-9-2018/,"Petr Minařík 2, Michal Kalvoda"
+2018-19-3,2018/19,3,3/4,2018-09-17,,Bianco B,domácí,4,1,výhra,3,,http://www.futsalbrno2.cz/detail/491/futsalovy-informacni-servis-17-9-2018-1-cast/,"Petr Minařík 2, Marek Šebesta, Michal Okleštěk"
+2018-19-4,2018/19,4,3/4,2018-09-17,,Carpe Diem,domácí,1,1,remíza,1,,http://www.futsalbrno2.cz/detail/491/futsalovy-informacni-servis-17-9-2018-1-cast/,Michal Kalvoda
+2018-19-5,2018/19,5,5/6,2018-10-01,,Poclain,domácí,2,4,prohra,0,,http://www.futsalbrno2.cz/detail/494/futsalovy-informacni-servis-1-10-2018-1-cast/,"Petr Minařík, Michal Kalvoda"
+2018-19-6,2018/19,6,5/6,2018-10-01,,Svážná,domácí,2,5,prohra,0,,http://www.futsalbrno2.cz/detail/494/futsalovy-informacni-servis-1-10-2018-1-cast/,"Michal Okleštěk, Petr Minařík"
+2018-19-7,2018/19,7,7/8,2018-10-07,,Excalibur,domácí,5,3,výhra,3,,http://www.futsalbrno2.cz/detail/497/futsalovy-informacni-servis-7-10-2018-2-cast/,"Sycha, Zbyněk Sabela, Jan Zvara, Ladislav Hofr, Michal Kalvoda"
+2018-19-8,2018/19,8,7/8,2018-10-07,,Escobar,domácí,6,5,výhra,3,,http://www.futsalbrno2.cz/detail/497/futsalovy-informacni-servis-7-10-2018-2-cast/,"Michal Kalvoda 3, Sycha 2, Michal Okleštěk"
+2018-19-9,2018/19,9,9/10,2018-10-15,,AC Brno,domácí,4,1,výhra,3,,http://www.futsalbrno2.cz/detail/499/futsalovy-informacni-servis-15-10-2018-2-cast/,"Petr Minařík 2, Zbyněk Sabela, Mustapha Aboulaiche"
+2018-19-10,2018/19,10,9/10,2018-10-15,,Gooners,domácí,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/499/futsalovy-informacni-servis-15-10-2018-2-cast/,"Michal Kalvoda, Petr Minařík, Zbyněk Sabela, Ladislav Hofr"
+2018-19-11,2018/19,11,11/12,2018-10-22,,Attack,domácí,2,6,prohra,0,,http://www.futsalbrno2.cz/detail/501/futsalovy-informacni-servis-22-10-2018-2-cast/,"Petr Minařík, Zbyněk Sabela"
+2018-19-12,2018/19,12,11/12,2018-10-22,,Atlantis B,domácí,4,5,prohra,0,,http://www.futsalbrno2.cz/detail/501/futsalovy-informacni-servis-22-10-2018-2-cast/,"Petr Minařík 3, Martin Pivko"
+2018-19-13,2018/19,13,13/14,2018-11-05,,Stones B,hosté,0,1,prohra,0,,http://www.futsalbrno2.cz/detail/505/futsalovy-informacni-servis-5-11-2018-1-cast/,bez gólu
+2018-19-14,2018/19,14,13/14,2018-11-05,,Jezdci,hosté,0,5,prohra,0,,http://www.futsalbrno2.cz/detail/505/futsalovy-informacni-servis-5-11-2018-1-cast/,bez gólu
+2018-19-15,2018/19,15,15,2018-11-12,,Nasan C,hosté,1,2,prohra,0,,http://www.futsalbrno2.cz/detail/510/futsalovy-informacni-servis-12-11-2018-2-cast/,Petr Minařík
+2018-19-16,2018/19,16,16/17,2019-04-08,,Citizens,hosté,7,0,výhra,3,,http://www.futsalbrno2.cz/detail/527/futsalovy-informacni-servis-8-4-2019/,"Petr Minařík 3, Michal Okleštěk 2, Michal Kalvoda, Jan Zvara"
+2018-19-17,2018/19,17,16/17,2019-04-08,,Restart,hosté,9,2,výhra,3,,http://www.futsalbrno2.cz/detail/527/futsalovy-informacni-servis-8-4-2019/,"Petr Minařík 4, Jan Zvara 2, Michal Okleštěk 2, Michal Kalvoda"
+2018-19-18,2018/19,18,18/19,2019-04-15,,Carpe Diem,hosté,9,0,výhra,3,,http://www.futsalbrno2.cz/detail/531/futsalovy-informacni-servis-15-4-2019/,"Michal Okleštěk 3, Petr Minařík 2, Zbyněk Sabela 2, Jan Zvara, Michal Kalvoda"
+2018-19-19,2018/19,19,18/19,2019-04-15,,Bianco B,hosté,3,3,remíza,1,,http://www.futsalbrno2.cz/detail/531/futsalovy-informacni-servis-15-4-2019/,"Petr Minařík, Michal Kalvoda, Michal Okleštěk"
+2018-19-20,2018/19,20,20/21,2019-04-29,,Svážná,hosté,3,4,prohra,0,,http://www.futsalbrno2.cz/detail/532/futsalovy-informacni-servis-29-4-2019/,"Michal Kalvoda 2, Petr Minařík"
+2018-19-21,2018/19,21,20/21,2019-04-29,,Poclain,hosté,9,1,výhra,3,,http://www.futsalbrno2.cz/detail/532/futsalovy-informacni-servis-29-4-2019/,"Petr Minařík 4, Jan Zvara 2, Michal Okleštěk 2, Martin Pivko"
+2018-19-22,2018/19,22,22/23,2019-05-06,,Excalibur,hosté,1,2,prohra,0,,http://www.futsalbrno2.cz/detail/533/futsalovy-informacni-servis-6-5-2019/,Ladislav Hofr
+2018-19-23,2018/19,23,22/23,2019-05-06,,Escobar,hosté,5,2,výhra,3,,http://www.futsalbrno2.cz/detail/533/futsalovy-informacni-servis-6-5-2019/,"Petr Minařík 2, Jan Zvara, Martin Pivko, Michal Okleštěk"
+2018-19-24,2018/19,24,24/25,2019-05-13,,Gooners,hosté,1,5,prohra,0,,http://www.futsalbrno2.cz/detail/534/futsalovy-informacni-servis-13-5-2018/,Petr Minařík
+2018-19-25,2018/19,25,24/25,2019-05-13,,AC Brno,hosté,1,4,prohra,0,,http://www.futsalbrno2.cz/detail/534/futsalovy-informacni-servis-13-5-2018/,Martin Pivko
+2018-19-26,2018/19,26,26/27,2019-05-27,,Atlantis B,hosté,7,4,výhra,3,,http://www.futsalbrno2.cz/detail/537/futsalovy-informacni-servis-27-5-2019/,"Petr Minařík 5, Ladislav Hofr, Pivko T."
+2018-19-27,2018/19,27,26/27,2019-05-27,,Attack,hosté,1,4,prohra,0,,http://www.futsalbrno2.cz/detail/537/futsalovy-informacni-servis-27-5-2019/,Petr Minařík
+2018-19-28,2018/19,28,28/29,2019-06-03,,Jezdci,domácí,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/539/futsalovy-informacni-servis-3-6-2019/,"Petr Minařík, Jan Zvara, Michal Okleštěk"
+2018-19-29,2018/19,29,28/29,2019-06-03,,Stones B,domácí,2,8,prohra,0,,http://www.futsalbrno2.cz/detail/539/futsalovy-informacni-servis-3-6-2019/,Petr Minařík 2
+2018-19-30,2018/19,30,30,2019-06-17,,Nasan C,domácí,3,5,prohra,0,,http://www.futsalbrno2.cz/detail/541/futsalovy-informacni-servis-17-6-2019/,"Petr Minařík 2, Jakub Jeřábek"
+2019-20-1,2019/20,1,,2019-09-09,,Restart,domácí,5,0,výhra,3,,http://www.futsalbrno2.cz/detail/549/futsalovy-informacni-servis-9-9-2019/,"Martin Pivko 2, Petr Minařík 2, Patrik Vogt"
+2019-20-2,2019/20,2,,2019-09-09,,Attack,domácí,1,1,remíza,1,,http://www.futsalbrno2.cz/detail/549/futsalovy-informacni-servis-9-9-2019/,Michal Okleštěk
+2019-20-3,2019/20,3,3/4,2019-09-15,,Jopparamu B,hosté,6,1,výhra,3,,http://www.futsalbrno2.cz/detail/550/futsalovy-informacni-servis-15-9-2019/,"Martin Pivko 2, Petr Minařík 2, Marek Šebesta, Jan Zvara"
+2019-20-4,2019/20,4,3/4,2019-09-15,,St.Lískovec,domácí,2,1,výhra,3,,http://www.futsalbrno2.cz/detail/550/futsalovy-informacni-servis-15-9-2019/,"Martin Pivko, Michal Okleštěk"
+2019-20-5,2019/20,5,5/6,2019-09-29,,Poclain,domácí,5,0,výhra,3,,http://www.futsalbrno2.cz/detail/553/futsalovy-informacni-servis-29-9-2019/,"Martin Pivko, Petr Minařík, Jan Zvara, Jakub Jeřábek, Mustapha Aboulaiche"
+2019-20-6,2019/20,6,5/6,2019-09-29,,Jobsko,domácí,4,1,výhra,3,,http://www.futsalbrno2.cz/detail/553/futsalovy-informacni-servis-29-9-2019/,"Martin Pivko, Petr Minařík, Mustapha Aboulaiche, Jan Zvara"
+2019-20-7,2019/20,7,7/8,2019-10-07,,Excalibur,domácí,4,3,výhra,3,,http://www.futsalbrno2.cz/detail/554/futsalovy-informacni-servis-7-10-2019/,"Martin Pivko 2, Matěj, Jakub Jeřábek"
+2019-20-8,2019/20,8,7/8,2019-10-07,,Bianco B,domácí,2,4,prohra,0,,http://www.futsalbrno2.cz/detail/554/futsalovy-informacni-servis-7-10-2019/,"Jan Zvara, Petr Minařík"
+2019-20-9,2019/20,9,9/10,2019-10-13,,Forza,domácí,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/557/futsalovy-informacni-servis-13-10-2019/,"Martin Pivko, Petr Minařík, Patrik Vogt"
+2019-20-10,2019/20,10,9/10,2019-10-13,,Gooners,domácí,4,3,výhra,3,,http://www.futsalbrno2.cz/detail/557/futsalovy-informacni-servis-13-10-2019/,"Petr Minařík 2, Martin Pivko, Ladislav Hofr"
+2019-20-11,2019/20,11,11/12,2019-10-20,,Citizens,domácí,7,3,výhra,3,,http://www.futsalbrno2.cz/detail/558/futsalovy-informacni-servis-20-10-2019/,"Petr Minařík 3, Patrik Vogt 2, Jakub Jeřábek, Michal Okleštěk"
+2019-20-12,2019/20,12,11/12,2019-10-20,,Wodowa C,domácí,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/558/futsalovy-informacni-servis-20-10-2019/,"Michal Okleštěk 2, Patrik Vogt"
+2019-20-13,2019/20,13,13/14,2019-11-04,,Stones B,hosté,1,4,prohra,0,,http://www.futsalbrno2.cz/detail/562/futsalovy-informacni-servis-4-11-2019/,Patrik Vogt
+2019-20-14,2019/20,14,13/14,2019-11-04,,Jezdci,hosté,0,5,prohra,0,,http://www.futsalbrno2.cz/detail/562/futsalovy-informacni-servis-4-11-2019/,bez gólu
+2020-21-1,2020/21,1,1/2,2020-09-07,,Restart,domácí,5,4,výhra,3,,http://www.futsalbrno2.cz/detail/610/futsalovy-informacni-servis-7-9-2020/,"Patrik Vogt 2, Ladislav Hofr, Petr Minařík, Martin Pivko"
+2020-21-2,2020/21,2,1/2,2020-09-07,,Attack,domácí,2,1,výhra,3,,http://www.futsalbrno2.cz/detail/610/futsalovy-informacni-servis-7-9-2020/,Petr Minařík 2
+2020-21-3,2020/21,3,3/4,2020-09-21,,St.Lískovec,domácí,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/612/futsalovy-informacni-servis-21-9-2020/,"Patrik Vogt 2, Petr Minařík"
+2020-21-4,2020/21,4,3/4,2020-09-21,,Žab. Vlci C,domácí,6,5,výhra,3,,http://www.futsalbrno2.cz/detail/612/futsalovy-informacni-servis-21-9-2020/,"Petr Minařík 2, Patrik Vogt 2, Jan Zvara, Michal Okleštěk"
+2020-21-5,2020/21,5,5/6,2020-09-28,,Kampa B,domácí,0,2,prohra,0,,http://www.futsalbrno2.cz/detail/614/futsalovy-informacni-servis-28-9-2020/,bez gólu
+2020-21-6,2020/21,6,5/6,2020-09-28,,Jobsko,domácí,5,1,výhra,3,,http://www.futsalbrno2.cz/detail/614/futsalovy-informacni-servis-28-9-2020/,"Patrik Vogt 2, Michal Okleštěk, Petr Minařík, Martin Pivko"
+2020-21-7,2020/21,7,7/8,2020-10-12,,Excalibur,domácí,8,0,výhra,3,,http://www.futsalbrno2.cz/detail/617/futsalovy-informacni-servis-12-10-2020/,"Petr Minařík 4, Jan Zvara 2, Pivko T., Jakub Jeřábek"
+2020-21-8,2020/21,8,7/8,2020-10-12,,Bianco B,domácí,3,6,prohra,0,,http://www.futsalbrno2.cz/detail/617/futsalovy-informacni-servis-12-10-2020/,Petr Minařík 3
+2021-22-1,2021/22,1,1/2,2021-09-06,,Restart,domácí,5,1,výhra,3,,http://www.futsalbrno2.cz/detail/635/futsalovy-informacni-servis-6-9-2021/,"Tomáš Rudolecký 3, Doležal, Kučera"
+2021-22-2,2021/22,2,1/2,2021-09-06,,Attack,domácí,2,5,prohra,0,,http://www.futsalbrno2.cz/detail/635/futsalovy-informacni-servis-6-9-2021/,"Tomáš Rudolecký, Patrik Vogt"
+2021-22-3,2021/22,3,3/4,2021-09-13,,St.Lískovec,domácí,5,1,výhra,3,,http://www.futsalbrno2.cz/detail/637/futsalovy-informacni-servis-13-9-2021/,"Tomáš Rudolecký 2, Doležal, Michal Okleštěk, Ladislav Hofr"
+2021-22-4,2021/22,4,3/4,2021-09-13,,Žab. Vlci C,domácí,9,0,výhra,3,,http://www.futsalbrno2.cz/detail/637/futsalovy-informacni-servis-13-9-2021/,"Patrik Vogt 3, Jan Zvara 2, Michal Okleštěk 2, Michal Kalvoda, Marek Šebesta"
+2021-22-5,2021/22,5,5/6,2021-09-27,,Sea Lions,domácí,5,2,výhra,3,,http://www.futsalbrno2.cz/detail/639/futsalovy-informacni-servis-27-9-2021/,"Michal Kalvoda, Tomáš Rudolecký, Marek Šebesta, Patrik Vogt, Michal Okleštěk"
+2021-22-6,2021/22,6,5/6,2021-09-27,,Jobsko,domácí,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/639/futsalovy-informacni-servis-27-9-2021/,"Tomáš Rudolecký 2, Marek Šebesta"
+2021-22-7,2021/22,7,7/8,2021-10-04,,Excalibur,domácí,8,1,výhra,3,,http://www.futsalbrno2.cz/detail/640/futsalovy-informacni-servis-4-10-2021/,"Tomáš Rudolecký 3, Michal Kalvoda 2, Patrik Vogt, Jan Zvara, Doležal"
+2021-22-8,2021/22,8,7/8,2021-10-04,,Bianco B,domácí,2,2,remíza,1,,http://www.futsalbrno2.cz/detail/640/futsalovy-informacni-servis-4-10-2021/,"Tomáš Rudolecký, Patrik Vogt"
+2021-22-9,2021/22,9,9/10,2021-10-18,,Bafan.11,hosté,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/642/futsalovy-informacni-servis-18-10-2021/,Tomáš Rudolecký 3
+2021-22-10,2021/22,10,9/10,2021-10-18,,Litrpůl,domácí,2,1,výhra,3,,http://www.futsalbrno2.cz/detail/642/futsalovy-informacni-servis-18-10-2021/,"Michal Kalvoda, Tomáš Rudolecký"
+2021-22-11,2021/22,11,11/12,2021-10-25,,Slavoj,domácí,2,6,prohra,0,,http://www.futsalbrno2.cz/detail/643/futsalovy-informacni-servis-25-10-2021/,Tomáš Rudolecký 2
+2021-22-12,2021/22,12,11/12,2021-10-25,,Wodowa C,domácí,1,5,prohra,0,,http://www.futsalbrno2.cz/detail/643/futsalovy-informacni-servis-25-10-2021/,Michal Okleštěk
+2021-22-13,2021/22,13,13/14,2021-11-01,,Stones B,hosté,2,5,prohra,0,,http://www.futsalbrno2.cz/detail/644/futsalovy-informacni-servis-1-11-2021/,"Michal Kalvoda, Tomáš Novák"
+2021-22-14,2021/22,14,13/14,2021-11-01,,Kocovina,hosté,8,4,výhra,3,,http://www.futsalbrno2.cz/detail/644/futsalovy-informacni-servis-1-11-2021/,"Jan Zvara 2, Bartl 2, Michal Kalvoda, Tomáš Novák, Ladislav Hofr, Marek Šebesta"
+2021-22-15,2021/22,15,17,2022-04-11,,Attack,hosté,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/668/futsalovy-informacni-servis-11-4-2022/,Bartl 3
+2021-22-16,2021/22,16,17,2022-04-11,,Restart,hosté,5,0,výhra,3,,http://www.futsalbrno2.cz/detail/668/futsalovy-informacni-servis-11-4-2022/,"Tomáš Rudolecký 4, Michal Okleštěk"
+2021-22-17,2021/22,17,17,2022-04-25,,Žab. Vlci C,hosté,3,11,prohra,0,,http://www.futsalbrno2.cz/detail/669/futsalovy-informacni-servis-25-4-2022/,"Doležal 2, Bartl"
+2021-22-18,2021/22,18,17,2022-04-25,,St.Lískovec,hosté,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/669/futsalovy-informacni-servis-25-4-2022/,"Michal Okleštěk 2, Bartl, Michal Kalvoda"
+2021-22-19,2021/22,19,20,2022-05-01,,Jobsko,hosté,6,5,výhra,3,,http://www.futsalbrno2.cz/detail/672/futsalovy-informacni-servis-1-5-2022/,"Tomáš Rudolecký 2, Petr Kříž, Bartl, Zbyněk Sabela, Tomáš Novák"
+2021-22-20,2021/22,20,20,2022-05-01,,Sea Lions,hosté,7,1,výhra,3,,http://www.futsalbrno2.cz/detail/672/futsalovy-informacni-servis-1-5-2022/,"Bartl 2, Michal Kalvoda, Tomáš Rudolecký, Michal Okleštěk, Zbyněk Sabela, Blažek"
+2021-22-21,2021/22,21,23,2022-05-16,,Excalibur,hosté,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/674/futsalovy-informacni-servis-16-5-2022/,Tomáš Rudolecký 3
+2021-22-22,2021/22,22,23,2022-05-16,,Bianco B,hosté,2,6,prohra,0,,http://www.futsalbrno2.cz/detail/674/futsalovy-informacni-servis-16-5-2022/,Ladislav Hofr 2
+2021-22-23,2021/22,23,24/25,2022-05-23,,Bafan.11,domácí,7,4,výhra,3,,http://www.futsalbrno2.cz/detail/675/futsalovy-informacni-servis-23-5-2022/,"Bartl 2, Marek Šebesta 2, Jan Zvara, Tomáš Rudolecký, Michal Kalvoda"
+2021-22-24,2021/22,24,24/25,2022-05-23,,Litrpůl,hosté,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/675/futsalovy-informacni-servis-23-5-2022/,"Bartl 2, Patrik Vogt"
+2021-22-25,2021/22,25,26,2022-05-30,,Wodowa C,hosté,8,2,výhra,3,,http://www.futsalbrno2.cz/detail/676/futsalovy-informacni-servis-30-5-2022/,"Tomáš Rudolecký 3, Marek Šebesta, Doležal, Michal Okleštěk, Patrik Vogt, Bartl"
+2021-22-26,2021/22,26,26,2022-05-30,,Slavoj,hosté,10,0,výhra,3,,http://www.futsalbrno2.cz/detail/676/futsalovy-informacni-servis-30-5-2022/,"Tomáš Rudolecký 5, Michal Kalvoda 2, Doležal 2, Bartl"
+2021-22-27,2021/22,27,28,2022-06-13,,Kocovina,domácí,11,0,výhra,3,,http://www.futsalbrno2.cz/detail/679/futsalovy-informacni-servis-13-6-2022/,"Michal Okleštěk 6, Tomáš Rudolecký 4, Marek Šebesta"
+2021-22-28,2021/22,28,28,2022-06-13,,Stones B,domácí,10,3,výhra,3,,http://www.futsalbrno2.cz/detail/679/futsalovy-informacni-servis-13-6-2022/,"Tomáš Rudolecký 4, Doležal 2, Michal Okleštěk 2, Michal Kalvoda, Patrik Vogt"
+2022-23-1,2022/23,1,3,2022-09-19,,Deportivo,domácí,2,1,výhra,3,,http://www.futsalbrno2.cz/detail/688/futsalovy-informacni-servis-19-9-2022/,"Michal Kalvoda, Bartl"
+2022-23-2,2022/23,2,3,2022-09-19,,Tropicana,domácí,2,0,výhra,3,,http://www.futsalbrno2.cz/detail/688/futsalovy-informacni-servis-19-9-2022/,Bartl 2
+2022-23-3,2022/23,3,,2022-10-10,,Litrpůl,domácí,2,4,prohra,0,,http://www.futsalbrno2.cz/detail/693/futsalovy-informacni-servis-10-10-2022/,"Doležal, Tomáš Rudolecký"
+2022-23-4,2022/23,4,,2022-10-10,,St.Lískovec,domácí,7,4,výhra,3,,http://www.futsalbrno2.cz/detail/693/futsalovy-informacni-servis-10-10-2022/,"Tomáš Rudolecký 3, Bartl 2, Zbyněk Sabela, Marek Šebesta"
+2022-23-5,2022/23,5,7,2022-10-24,,Attack,domácí,0,5,prohra,0,,http://www.futsalbrno2.cz/detail/696/futsalovy-informacni-servis-24-10-2022/,bez gólu
+2022-23-6,2022/23,6,7,2022-10-24,,Gepard,domácí,3,10,prohra,0,,http://www.futsalbrno2.cz/detail/696/futsalovy-informacni-servis-24-10-2022/,Jan Zvara 3
+2022-23-7,2022/23,7,10,2022-11-14,,Blue Flames B,hosté,5,5,remíza,1,,http://www.futsalbrno2.cz/detail/699/futsalovy-informacni-servis-14-11-2022/,"Tomáš Rudolecký 4, Ondra"
+2022-23-8,2022/23,8,10,2022-11-14,,All in,domácí,3,12,prohra,0,,http://www.futsalbrno2.cz/detail/699/futsalovy-informacni-servis-14-11-2022/,"Ondra 2, Tomáš Rudolecký"
+2022-23-9,2022/23,9,12,2022-11-28,,Wodowa C,domácí,3,3,remíza,1,,http://www.futsalbrno2.cz/detail/701/futsalovy-informacni-servis-28-11-2022/,"Tomáš Rudolecký, Tomáš Novák, Patrik Vogt"
+2022-23-10,2022/23,10,12,2022-11-28,,XXX,domácí,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/701/futsalovy-informacni-servis-28-11-2022/,Tomáš Rudolecký 3
+2022-23-11,2022/23,11,13,2022-12-12,,Orel Řečk. B,hosté,8,0,výhra,3,,http://www.futsalbrno2.cz/detail/703/futsalovy-informacni-servis-12-12-2022/,"Tomáš Rudolecký 4, Tomáš Novák 2, Michal Kalvoda, Marek Šebesta"
+2022-23-12,2022/23,12,13,2022-12-12,,Stones B,hosté,2,4,prohra,0,,http://www.futsalbrno2.cz/detail/703/futsalovy-informacni-servis-12-12-2022/,"Tomáš Rudolecký, Michal Kalvoda"
+2022-23-13,2022/23,13,15,2023-03-13,,Tropicana,hosté,6,7,prohra,0,,http://www.futsalbrno2.cz/detail/717/futsalovy-informacni-servis-13-03-2023/,"Tomáš Rudolecký 3, Čumpl 2, Marek Šebesta"
+2022-23-14,2022/23,14,15,2023-03-13,,Deportivo,hosté,3,7,prohra,0,,http://www.futsalbrno2.cz/detail/717/futsalovy-informacni-servis-13-03-2023/,"Ladislav Hofr, Tomáš Rudolecký, Čumpl"
+2022-23-15,2022/23,15,17/18,2023-03-27,,St.Lískovec,hosté,6,4,výhra,3,,http://www.futsalbrno2.cz/detail/719/futsalovy-informacni-servis-27-03-2023/,"Michal Okleštěk 2, Ondřej Vágner 2, Vít Hatlapatka 2"
+2022-23-16,2022/23,16,17/18,2023-03-27,,Litrpůl,hosté,1,2,prohra,0,,http://www.futsalbrno2.cz/detail/719/futsalovy-informacni-servis-27-03-2023/,Tomáš Rudolecký
+2022-23-17,2022/23,17,21/22,2023-05-01,,Attack,hosté,2,2,remíza,1,,http://www.futsalbrno2.cz/detail/725/futsalovy-informacni-servis-1-5-2023/,"Zbyněk Sabela, Parys"
+2022-23-18,2022/23,18,21/22,2023-05-01,,Gepard,hosté,9,1,výhra,3,,http://www.futsalbrno2.cz/detail/725/futsalovy-informacni-servis-1-5-2023/,"Jan Zvara 3, Ondřej Vágner 2, Kryštof, Beránek L., Parys, Marek Šebesta"
+2022-23-19,2022/23,19,24,2023-05-15,,Blue Flames B,domácí,1,10,prohra,0,,http://www.futsalbrno2.cz/detail/727/futsalovy-informacni-servis-15-5-2023/,Parys
+2022-23-20,2022/23,20,24,2023-05-15,,All in,hosté,5,0,výhra,3,,http://www.futsalbrno2.cz/detail/727/futsalovy-informacni-servis-15-5-2023/,kontumace
+2022-23-21,2022/23,21,25/26,2023-05-29,,XXX,hosté,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/732/futsalovy-informacni-servis-29-5-2023/,"Jan Zvara 2, Ondřej Vágner"
+2022-23-22,2022/23,22,25/26,2023-05-29,,Wodowa C,hosté,3,2,výhra,3,,http://www.futsalbrno2.cz/detail/732/futsalovy-informacni-servis-29-5-2023/,Jan Zvara 3
+2022-23-23,2022/23,23,27/28,2023-06-12,,Stones B,domácí,4,1,výhra,3,,http://www.futsalbrno2.cz/detail/734/futsalovy-informacni-servis-12-6-2023/,"Tomáš Rudolecký 2, Zbyněk Sabela, Jan Zvara"
+2022-23-24,2022/23,24,27/28,2023-06-12,,Orel Řečk. B,domácí,5,4,výhra,3,,http://www.futsalbrno2.cz/detail/734/futsalovy-informacni-servis-12-6-2023/,"Tomáš Rudolecký 3, Jan Zvara 2"
+2023-24-1,2023/24,1,3,2023-09-18,,Deportivo,domácí,3,6,prohra,0,,http://www.futsalbrno2.cz/detail/741/futsalovy-informacni-servis-18-9-2023/,"Hopjan, Michal Kalvoda, Jan Zvara"
+2023-24-2,2023/24,2,3,2023-09-18,,Juventus,domácí,4,3,výhra,3,,http://www.futsalbrno2.cz/detail/741/futsalovy-informacni-servis-18-9-2023/,"Patrik Vogt 2, Michal Kalvoda, Hopjan"
+2023-24-3,2023/24,3,4,2023-09-25,,Litrpůl,domácí,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/742/futsalovy-informacni-servis-25-9-2023/,"Ondřej Vágner 2, Jan Zvara, Nejedlý"
+2023-24-4,2023/24,4,4,2023-09-25,,St.Lískovec,domácí,3,4,prohra,0,,http://www.futsalbrno2.cz/detail/742/futsalovy-informacni-servis-25-9-2023/,"Tomáš Rudolecký, Zbyněk Sabela, Hopjan"
+2023-24-5,2023/24,5,5/6,2023-10-09,,Slavoj,domácí,3,1,výhra,3,,http://www.futsalbrno2.cz/detail/746/futsalovy-informacni-servis-9-10-2023/,"Tomáš Rudolecký 2, Hopjan"
+2023-24-6,2023/24,6,5/6,2023-10-09,,Escobar,domácí,0,3,prohra,0,,http://www.futsalbrno2.cz/detail/746/futsalovy-informacni-servis-9-10-2023/,bez gólu
+2023-24-7,2023/24,7,8,2023-10-23,,Attack,domácí,6,3,výhra,3,,http://www.futsalbrno2.cz/detail/749/futsalovy-informacni-servis-23-10-2023/,"Jan Zvara 2, Tomáš Rudolecký 2, Tomáš Novák, Patrik Vogt"
+2023-24-8,2023/24,8,8,2023-10-23,,Excalibur,domácí,5,1,výhra,3,,http://www.futsalbrno2.cz/detail/749/futsalovy-informacni-servis-23-10-2023/,"Hopjan, Patrik Vogt, Tomáš Novák, Tomáš Rudolecký, Jan Zvara"
+2023-24-9,2023/24,9,9,2023-11-06,,Wodowa C,domácí,4,4,remíza,1,,http://www.futsalbrno2.cz/detail/751/futsalovy-informacni-servis-6-11-2023/,"Ondřej Vágner, Patrik Vogt, Patrik Buček, Hopjan"
+2023-24-10,2023/24,10,9,2023-11-06,,All in,domácí,6,3,výhra,3,,http://www.futsalbrno2.cz/detail/751/futsalovy-informacni-servis-6-11-2023/,"Hopjan 3, Tomáš Rudolecký, Ondřej Vágner, Zbyněk Sabela"
+2023-24-11,2023/24,11,12,2023-11-20,,XXX,domácí,3,8,prohra,0,,http://www.futsalbrno2.cz/detail/753/futsalovy-informacni-servis-20-11-2023/,Tomáš Rudolecký 3
+2023-24-12,2023/24,12,12,2023-11-20,,Kometa B,hosté,0,5,prohra,0,,http://www.futsalbrno2.cz/detail/753/futsalovy-informacni-servis-20-11-2023/,bez gólu
+2023-24-13,2023/24,13,14,2023-12-11,,Orel Řečk. B,hosté,3,4,prohra,0,,http://www.futsalbrno2.cz/detail/756/futsalovy-informacni-servis-11-12-2023/,"Tomáš Rudolecký, Patrik Buček, Hopjan"
+2023-24-14,2023/24,14,14,2023-12-11,,Stones B,hosté,2,2,remíza,1,,http://www.futsalbrno2.cz/detail/756/futsalovy-informacni-servis-11-12-2023/,"Hopjan, Patrik Buček"
+2023-24-15,2023/24,15,15/16,2024-03-11,,Juventus,hosté,8,2,výhra,3,,http://www.futsalbrno2.cz/detail/771/futsalovy-informacni-servis-11-3-2024/,"Tomáš Rudolecký 4, Zbyněk Sabela 2, Hopjan, Jan Zvara"
+2023-24-16,2023/24,16,15/16,2024-03-11,,Deportivo,hosté,4,7,prohra,0,,http://www.futsalbrno2.cz/detail/771/futsalovy-informacni-servis-11-3-2024/,"Tomáš Rudolecký 2, Hopjan, Zbyněk Sabela"
+2023-24-17,2023/24,17,17/18,2024-03-25,,St.Lískovec,hosté,5,3,výhra,3,,http://www.futsalbrno2.cz/detail/773/futsalovy-informacni-servis-25-3-2024/,"Tomáš Rudolecký 4, Hopjan"
+2023-24-18,2023/24,18,17/18,2024-03-25,,Litrpůl,hosté,1,3,prohra,0,,http://www.futsalbrno2.cz/detail/773/futsalovy-informacni-servis-25-3-2024/,Hopjan
+2023-24-19,2023/24,19,19/20,2024-04-15,,Escobar,hosté,4,3,výhra,3,,http://www.futsalbrno2.cz/detail/775/futsalovy-informacni-servis-15-4-2024/,"Tomáš Rudolecký 3, Ondřej Vágner"
+2023-24-20,2023/24,20,19/20,2024-04-15,,Slavoj,hosté,2,4,prohra,0,,http://www.futsalbrno2.cz/detail/775/futsalovy-informacni-servis-15-4-2024/,"Tomáš Novák, Hopjan"
+2023-24-21,2023/24,21,21/22,2024-04-29,,Attack,hosté,4,6,prohra,0,,http://www.futsalbrno2.cz/detail/778/futsalovy-informacni-servis-29-4-2024/,"Hopjan, Ondřej Vágner, Jan Zvara, Zbyněk Sabela"
+2023-24-22,2023/24,22,21/22,2024-04-29,,Excalibur,hosté,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/778/futsalovy-informacni-servis-29-4-2024/,Tomáš Rudolecký 4
+2023-24-23,2023/24,23,23/24,2024-05-13,,All in,hosté,2,8,prohra,0,,http://www.futsalbrno2.cz/detail/780/futsalovy-informacni-servis-13-5-2024/,Hopjan 2
+2023-24-24,2023/24,24,23/24,2024-05-13,,Wodowa C,hosté,1,2,prohra,0,,http://www.futsalbrno2.cz/detail/780/futsalovy-informacni-servis-13-5-2024/,Hopjan
+2023-24-25,2023/24,25,25/26,2024-05-27,,XXX,hosté,2,1,výhra,3,,http://www.futsalbrno2.cz/detail/782/futsalovy-informacni-servis-27-5-2024/,"Tomáš Rudolecký, Ondřej Vágner"
+2023-24-26,2023/24,26,25/26,2024-05-27,,Kometa B,domácí,1,0,výhra,3,,http://www.futsalbrno2.cz/detail/782/futsalovy-informacni-servis-27-5-2024/,Patrik Vogt
+2023-24-27,2023/24,27,27/28,2024-06-10,,Stones B,domácí,2,5,prohra,0,,http://www.futsalbrno2.cz/detail/785/futsalovy-informacni-servis-10-6-2024/,"Marek Šebesta, Ondřej Vágner"
+2023-24-28,2023/24,28,27/28,2024-06-10,,Orel Řečk. B,domácí,4,5,prohra,0,,http://www.futsalbrno2.cz/detail/785/futsalovy-informacni-servis-10-6-2024/,"Jan Zvara, Tomáš Rudolecký, Ondřej Vágner, Marek Šebesta"
+2024-25-1,2024/25,1,1/3,2024-09-23,,Kalábek B,domácí,0,9,prohra,0,,http://www.futsalbrno2.cz/detail/793/futsalovy-informacni-servis-23-9-2024/,bez gólu
+2024-25-2,2024/25,2,1/3,2024-09-23,,Deportivo,domácí,1,7,prohra,0,,http://www.futsalbrno2.cz/detail/793/futsalovy-informacni-servis-23-9-2024/,Michal Okleštěk
+2024-25-3,2024/25,3,1/3,2024-09-23,,Litrpůl,domácí,4,1,výhra,3,,http://www.futsalbrno2.cz/detail/793/futsalovy-informacni-servis-23-9-2024/,"Jan Popelínský, Patrik Vogt, Tomáš Rudolecký, Zbyněk Sabela"
+2024-25-4,2024/25,4,1/3,2024-09-23,,Slavoj,domácí,4,10,prohra,0,,http://www.futsalbrno2.cz/detail/793/futsalovy-informacni-servis-23-9-2024/,"Petr Kříž 2, Tomáš Rudolecký, Patrik Vogt"
+2024-25-5,2024/25,5,5,2024-10-14,,R.I.P.,domácí,4,0,výhra,3,,http://www.futsalbrno2.cz/detail/797/futsalovy-informacni-servis-14-10-2024/,"Patrik Buček 3, Jan Popelínský"
+2024-25-6,2024/25,6,5,2024-10-14,,Atraps C,domácí,5,6,prohra,0,,http://www.futsalbrno2.cz/detail/797/futsalovy-informacni-servis-14-10-2024/,"Patrik Buček 2, Jan Popelínský 2, Marek Šebesta"
+2024-25-7,2024/25,7,7/8,2024-10-29,,Tropicana,domácí,5,6,prohra,0,,http://www.futsalbrno2.cz/detail/799/futsalovy-informacni-servis-29-10-2024/,"Tomáš Rudolecký 2, Jan Zvara, Patrik Vogt, Ondřej Vágner"
+2024-25-8,2024/25,8,7/8,2024-10-29,,Oltec,domácí,1,9,prohra,0,,http://www.futsalbrno2.cz/detail/799/futsalovy-informacni-servis-29-10-2024/,Jan Zvara
+2024-25-9,2024/25,9,10,2024-11-11,,Starobrno B,domácí,3,5,prohra,0,,http://www.futsalbrno2.cz/detail/802/futsalovy-informacni-servis-11-11-2024/,"Tomáš Rudolecký 2, Jan Zvara"
+2024-25-10,2024/25,10,10,2024-11-11,,XXX,domácí,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/802/futsalovy-informacni-servis-11-11-2024/,"Petr Minařík 3, Tomáš Novák"
+2024-25-11,2024/25,11,14,2024-12-09,,Stones B,hosté,3,4,prohra,0,,http://www.futsalbrno2.cz/detail/804/futsalovy-informacni-servis-9-12-2024/,"Tomáš Rudolecký, Lukáš Kozohorský, Marek Šebesta"
+2024-25-12,2024/25,12,14,2024-12-09,,Orel Řečk. B,hosté,2,7,prohra,0,,http://www.futsalbrno2.cz/detail/804/futsalovy-informacni-servis-9-12-2024/,"Tomáš Rudolecký, Zbyněk Sabela"
+2024-25-13,2024/25,13,15,2024-12-16,,Escobar,hosté,2,0,výhra,3,,http://www.futsalbrno2.cz/detail/805/futsalovy-informacni-servis-16-12-2024/,Tomáš Rudolecký 2
+2024-25-14,2024/25,14,16/17,2025-03-10,,Deportivo,hosté,9,3,výhra,3,,http://www.futsalbrno2.cz/detail/817/futsalovy-informacni-servis-10-3-2025/,"Tomáš Rudolecký 6, Tomáš Novák, Ladislav Hofr, Jan Zvara"
+2024-25-15,2024/25,15,16/17,2025-03-10,,Kalábek B,hosté,2,2,remíza,1,,http://www.futsalbrno2.cz/detail/817/futsalovy-informacni-servis-10-3-2025/,"Jan Zvara, Zbyněk Sabela"
+2024-25-16,2024/25,16,18/19,2025-03-24,,Slavoj,hosté,1,5,prohra,0,,http://www.futsalbrno2.cz/detail/819/futsalovy-informacni-servis-24-3-2025/,Tomáš Novák
+2024-25-17,2024/25,17,18/19,2025-03-24,,Litrpůl,hosté,4,3,výhra,3,,http://www.futsalbrno2.cz/detail/819/futsalovy-informacni-servis-24-3-2025/,Tomáš Rudolecký 4
+2024-25-18,2024/25,18,21,2025-04-14,,Atraps C,hosté,4,8,prohra,0,,http://www.futsalbrno2.cz/detail/822/futsalovy-informacni-servis-14-4-2025/,"Tomáš Rudolecký 2, Tomáš Novák 2"
+2024-25-19,2024/25,19,21,2025-04-14,,R.I.P.,hosté,4,6,prohra,0,,http://www.futsalbrno2.cz/detail/822/futsalovy-informacni-servis-14-4-2025/,"Jan Zvara 2, Zbyněk Sabela, Ondřej Vágner"
+2024-25-20,2024/25,20,20,2025-04-28,,Tropicana,hosté,1,1,remíza,1,,http://www.futsalbrno2.cz/detail/825/futsalovy-informacni-servis-28-4-2025/,Jan Popelínský
+2024-25-21,2024/25,21,20,2025-04-28,,Oltec,hosté,5,7,prohra,0,,http://www.futsalbrno2.cz/detail/825/futsalovy-informacni-servis-28-4-2025/,"Zbyněk Sabela, Marek Šebesta, Jan Zvara 3"
+2024-25-22,2024/25,22,24/25,2025-05-12,,XXX,hosté,1,9,prohra,0,,http://www.futsalbrno2.cz/detail/827/futsalovy-informacni-servis-12-5-2025/,Marek Šebesta
+2024-25-23,2024/25,23,24/25,2025-05-12,,Starobrno B,hosté,6,5,výhra,3,,http://www.futsalbrno2.cz/detail/827/futsalovy-informacni-servis-12-5-2025/,"Jan Popelínský 2, Zbyněk Sabela, Jan Zvara, Tomáš Rudolecký, Ondřej Vágner"
+2024-25-24,2024/25,24,26/27,2025-05-26,,Red Devils,hosté,4,5,prohra,0,,http://www.futsalbrno2.cz/detail/831/futsalovy-informacni-servis-26-5-2025/,"Ondřej Vágner, Mustapha Aboulaiche, Jan Popelínský 2"
+2024-25-25,2024/25,25,26/27,2025-05-26,,Attack,hosté,0,4,prohra,0,,http://www.futsalbrno2.cz/detail/831/futsalovy-informacni-servis-26-5-2025/,bez gólu
+2024-25-26,2024/25,26,28/29,2025-06-09,,Orel Řečk. B,domácí,1,7,prohra,0,,http://www.futsalbrno2.cz/detail/834/futsalovy-informacni-servis-9-6-2025/,Jan Zvara
+2024-25-27,2024/25,27,28/29,2025-06-09,,Stones B,domácí,4,2,výhra,3,,http://www.futsalbrno2.cz/detail/834/futsalovy-informacni-servis-9-6-2025/,"Jan Popelínský 2, Jan Zvara, Tomáš Novák"
+2024-25-28,2024/25,28,30,2025-06-16,,Escobar,domácí,2,3,prohra,0,,http://www.futsalbrno2.cz/detail/836/futsalovy-informacni-servis-16-6-2025/,"Tomáš Novák, Tomáš Rudolecký"
+f51be6a0-34ae-4a90-a2d2-acaaea0586c8,2025/26,1,1,2025-09-14,17:20,Oltec Gang,hosté,2,4,prohra,0,20,https://www.fotbal.cz/futsal/zapasy/futsal/f51be6a0-34ae-4a90-a2d2-acaaea0586c8,
+a752c5de-3317-45d6-9f9d-00dc89d3b9d4,2025/26,2,2,2025-09-14,18:10,San Marino B,hosté,0,3,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/a752c5de-3317-45d6-9f9d-00dc89d3b9d4,
+6957158f-7f1f-47dd-89ce-7c8e2f582f1d,2025/26,3,15,2025-10-05,15:40,Escobar,hosté,1,2,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/6957158f-7f1f-47dd-89ce-7c8e2f582f1d,
+36a52b33-6acb-4d12-93ea-9c64f7e160f9,2025/26,4,3,2025-10-05,16:30,Litrpůl,domácí,1,5,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/36a52b33-6acb-4d12-93ea-9c64f7e160f9,
+dbe6b018-a0e2-4acb-8eca-4c857ab85087,2025/26,5,6,2025-10-12,17:20,XXX,domácí,0,5,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/dbe6b018-a0e2-4acb-8eca-4c857ab85087,
+1e21209a-6840-4b96-be69-7ca4f41fda75,2025/26,6,5,2025-10-12,18:10,Komec,domácí,3,6,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/1e21209a-6840-4b96-be69-7ca4f41fda75,
+8c722b25-ca1b-4cce-b7f0-52b1715f0c80,2025/26,7,7,2025-10-26,17:20,Red Devils,domácí,0,6,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/8c722b25-ca1b-4cce-b7f0-52b1715f0c80,
+0a45a7a3-7d68-4cd4-84d6-77af0207313b,2025/26,8,8,2025-10-26,18:10,Attack,domácí,2,8,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/0a45a7a3-7d68-4cd4-84d6-77af0207313b,
+02821854-38a8-4dae-8646-8a1bb0173a92,2025/26,9,9,2025-11-09,09:00,Orel Řečk. B,hosté,4,4,remíza,1,10,https://www.fotbal.cz/futsal/zapasy/futsal/02821854-38a8-4dae-8646-8a1bb0173a92,
+b75c7a57-6b7c-4543-9cde-b67a40288790,2025/26,10,10,2025-11-09,10:40,Stones,hosté,3,8,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/b75c7a57-6b7c-4543-9cde-b67a40288790,
+2118b1cb-f27b-489b-9cbd-efd62c7bcb16,2025/26,11,11,2025-11-23,15:40,Diverso,domácí,1,1,remíza,1,10,https://www.fotbal.cz/futsal/zapasy/futsal/2118b1cb-f27b-489b-9cbd-efd62c7bcb16,
+a5208bf7-62f4-4a39-afd0-08a7b4633dde,2025/26,12,12,2025-11-23,17:20,R.I.P.,domácí,3,9,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/a5208bf7-62f4-4a39-afd0-08a7b4633dde,
+3defe20c-e202-4bd8-a3fb-dd50025a2b6c,2025/26,13,13,2025-12-07,09:00,Kalábek,hosté,5,6,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/3defe20c-e202-4bd8-a3fb-dd50025a2b6c,
+1a3d0c29-f3be-4bff-9294-e4811d2033bf,2025/26,14,14,2025-12-07,10:40,Deportivo,hosté,7,2,výhra,3,5,https://www.fotbal.cz/futsal/zapasy/futsal/1a3d0c29-f3be-4bff-9294-e4811d2033bf,
+95e361c9-2e49-49f0-be31-6aa90b5f32e4,2025/26,15,17,2026-03-08,17:20,San Marino B,domácí,2,10,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/95e361c9-2e49-49f0-be31-6aa90b5f32e4,
+57a02609-2b49-47b5-89c7-4cc4b6f7fc55,2025/26,16,16,2026-03-08,18:10,Oltec Gang,domácí,5,2,výhra,3,5,https://www.fotbal.cz/futsal/zapasy/futsal/57a02609-2b49-47b5-89c7-4cc4b6f7fc55,
+3ea23c86-cea5-4d98-88d5-d93405db2bc5,2025/26,17,18,2026-03-20,19:20,Litrpůl,hosté,2,2,remíza,1,5,https://www.fotbal.cz/futsal/zapasy/futsal/3ea23c86-cea5-4d98-88d5-d93405db2bc5,
+a6461212-fb72-4389-a024-88e3818741ae,2025/26,18,30,2026-03-20,20:10,Escobar,domácí,4,5,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/a6461212-fb72-4389-a024-88e3818741ae,
+7dbeafa3-199f-490d-85dd-4a5d9998bc3c,2025/26,19,20,2026-04-12,15:40,Komec,hosté,2,4,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/7dbeafa3-199f-490d-85dd-4a5d9998bc3c,
+568400c6-2547-4b2f-81b0-52fba5725151,2025/26,20,21,2026-04-12,17:20,XXX,hosté,1,8,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/568400c6-2547-4b2f-81b0-52fba5725151,
+6f05ae10-72f7-41a3-8c11-0cfb5f1f82d4,2025/26,21,22,2026-04-26,15:40,Red Devils,hosté,2,1,výhra,3,5,https://www.fotbal.cz/futsal/zapasy/futsal/6f05ae10-72f7-41a3-8c11-0cfb5f1f82d4,
+6fbc274b-bded-444d-bf48-53daf78cfe41,2025/26,22,23,2026-04-26,17:20,Attack,hosté,3,5,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/6fbc274b-bded-444d-bf48-53daf78cfe41,
+3a59278c-4902-4f4b-894f-351a0ba72f6b,2025/26,23,25,2026-05-10,17:20,Stones,domácí,0,9,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/3a59278c-4902-4f4b-894f-351a0ba72f6b,
+91cece78-096e-46f0-85f9-b2c074f12846,2025/26,24,24,2026-05-10,18:10,Orel Řečk. B,domácí,0,10,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/91cece78-096e-46f0-85f9-b2c074f12846,
+afc1fda1-038b-4eaa-81ae-f163a7b4dd9f,2025/26,25,27,2026-05-24,17:20,R.I.P.,hosté,0,5,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/afc1fda1-038b-4eaa-81ae-f163a7b4dd9f,
+996d977b-c3ef-445f-9b30-3949656cfad1,2025/26,26,26,2026-05-24,18:10,Diverso,hosté,0,6,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/996d977b-c3ef-445f-9b30-3949656cfad1,
+9ca6fad3-e5d3-4962-98c3-27ce7eecb09d,2025/26,27,28,2026-06-07,17:20,Kalábek,domácí,3,7,prohra,0,20,https://www.fotbal.cz/futsal/zapasy/futsal/9ca6fad3-e5d3-4962-98c3-27ce7eecb09d,
+be57bb35-aae8-463e-9760-4c1bf3361e28,2025/26,28,29,2026-06-07,18:10,Deportivo,domácí,2,9,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/be57bb35-aae8-463e-9760-4c1bf3361e28,"Tomáš Novák, Jan Zvara"
+bb3b0072-9e4d-4074-ab00-c729f911ebd6,2026/27,1,2,2026-09-11,18:30,Litrpůl,hosté,0,4,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/bb3b0072-9e4d-4074-ab00-c729f911ebd6,
+e43bc2f9-139c-4b02-8d16-4a1f8dc75e59,2026/27,2,15,2026-09-11,20:10,Žab. Vlci C,hosté,1,4,prohra,0,2,https://www.fotbal.cz/futsal/zapasy/futsal/e43bc2f9-139c-4b02-8d16-4a1f8dc75e59,
+b9a817af-51ba-4854-b748-42f04d512d9f,2026/27,3,4,2026-09-20,14:50,Tragedie,domácí,1,9,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/b9a817af-51ba-4854-b748-42f04d512d9f,
+11c7bf0f-586e-48ff-9113-af0f3a01ab46,2026/27,4,3,2026-09-20,15:40,XXX,domácí,2,12,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/11c7bf0f-586e-48ff-9113-af0f3a01ab46,
+8c83b6d0-1d09-44dc-86d7-b7a020293cfa,2026/27,5,5,2026-10-11,13:10,AFK Modřice,hosté,1,5,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/8c83b6d0-1d09-44dc-86d7-b7a020293cfa,
+a3be4a35-82ce-4976-8d77-f296fd58ee95,2026/27,6,6,2026-10-11,14:50,Legal,hosté,1,4,prohra,0,20,https://www.fotbal.cz/futsal/zapasy/futsal/a3be4a35-82ce-4976-8d77-f296fd58ee95,
+6584606e-a83a-4284-ab48-479230a3a154,2026/27,7,8,2026-10-18,14:00,Diverso,domácí,0,7,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/6584606e-a83a-4284-ab48-479230a3a154,
+7bbad8fd-0f9b-4c65-9411-86d09eec01a5,2026/27,8,7,2026-10-18,14:50,R.I.P.,domácí,0,7,prohra,0,10,https://www.fotbal.cz/futsal/zapasy/futsal/7bbad8fd-0f9b-4c65-9411-86d09eec01a5,
+f7a83bbe-1dc5-4643-9c7e-b0fd4da13b1a,2026/27,9,10,2026-11-08,16:30,Attack,hosté,3,7,prohra,0,7,https://www.fotbal.cz/futsal/zapasy/futsal/f7a83bbe-1dc5-4643-9c7e-b0fd4da13b1a,
+1a144921-9114-4c1d-83f7-55ad46c75233,2026/27,10,9,2026-11-08,18:10,Kalábek,hosté,3,5,prohra,0,7,https://www.fotbal.cz/futsal/zapasy/futsal/1a144921-9114-4c1d-83f7-55ad46c75233,
+d9b658fd-3efb-4254-99eb-96159305009a,2026/27,11,12,2026-11-22,17:20,Orel Řečk. D,domácí,1,4,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/d9b658fd-3efb-4254-99eb-96159305009a,
+0aac0c8c-8f51-4fe7-9cb4-0f05241922e4,2026/27,12,11,2026-11-22,18:10,Stones,domácí,2,6,prohra,0,5,https://www.fotbal.cz/futsal/zapasy/futsal/0aac0c8c-8f51-4fe7-9cb4-0f05241922e4,
+6e69dc68-3609-4fb5-a834-02bda5233c58,2026/27,13,13,2026-12-06,09:50,San Marino B,hosté,4,3,výhra,3,5,https://www.fotbal.cz/futsal/zapasy/futsal/6e69dc68-3609-4fb5-a834-02bda5233c58,
+4abff09d-407f-4b3f-a3cc-c46ee91e626e,2026/27,14,14,2026-12-06,11:30,Escobar,hosté,5,4,výhra,3,5,https://www.fotbal.cz/futsal/zapasy/futsal/4abff09d-407f-4b3f-a3cc-c46ee91e626e,
