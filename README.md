@@ -4,7 +4,9 @@ Interaktivní přehled futsalového týmu Eliška Brno B od sezóny 2017/18 do 2
 
 ## Jak přehled otevřít
 
-Stáhni [`index.html`](index.html) (tlačítko „Download raw file“) a otevři ho v prohlížeči. Všechno je v jednom souboru a funguje i bez internetu.
+Webová stránka: https://lama9zvaraj.github.io/Eliska-B-futsal/
+
+Bez internetu: stáhni [`index.html`](index.html) (tlačítko „Download raw file“) a otevři ho v prohlížeči. Všechno je v jednom souboru.
 
 ## Co je v repozitáři
 
